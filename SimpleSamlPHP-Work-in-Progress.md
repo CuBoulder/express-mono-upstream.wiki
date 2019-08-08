@@ -26,6 +26,7 @@ In case you get locked out of the site or something explodes, use the latest bac
 
 Links:
   - Drupal Module: https://www.drupal.org/project/simplesamlphp_auth
+  - https://dev-saml-0.pantheonsite.io/simplesaml/
 
 
 
