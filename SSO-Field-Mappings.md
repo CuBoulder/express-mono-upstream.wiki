@@ -9,3 +9,5 @@
 **uid (Identikey)** `urn:oid:0.9.2342.19200300.100.1.1`
 
 **mail (Email Address)** `urn:oid:0.9.2342.19200300.100.1.3`
+
+**eduPersonAffiliation (Affiliations)** `urn:oid:1.3.6.1.4.1.5923.1.1.1.1`
